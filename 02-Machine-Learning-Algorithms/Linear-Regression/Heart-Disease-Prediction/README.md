@@ -6,3 +6,5 @@ health features.
 
 ## Project Type
 Guided Machine Learning Project
+
+Disclaimer: This project is developed for educational purposes only. Its predictions are not intended for medical diagnosis or clinical decision-making.

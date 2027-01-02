@@ -1,0 +1,58 @@
+# Hyperparameter Tuning Using GridSearchCV and RandomizedSearchCV
+
+## Project Overview
+This project explores two hyperparameter optimization techniques provided by Scikit-learn: **GridSearchCV** and **RandomizedSearchCV**.
+
+Both techniques help identify suitable hyperparameter combinations for machine learning models and improve model performance through cross-validation.
+
+## Objective
+The main objective of this project is to understand and implement different hyperparameter-tuning techniques, compare their approaches, and learn how parameter selection influences machine learning model performance.
+
+## Techniques Implemented
+
+### 1. GridSearchCV
+GridSearchCV performs an exhaustive search over all specified hyperparameter combinations. It evaluates each combination using cross-validation to identify the best parameters.
+
+### 2. RandomizedSearchCV
+RandomizedSearchCV randomly selects a specified number of hyperparameter combinations from the given parameter distributions. It can explore a large parameter space more efficiently than an exhaustive grid search.
+
+## What I Practiced
+- Understanding machine learning hyperparameters.
+- Defining parameter grids and distributions.
+- Implementing GridSearchCV.
+- Implementing RandomizedSearchCV.
+- Applying cross-validation.
+- Identifying the best hyperparameters.
+- Evaluating model performance after tuning.
+
+## Methodology
+1. Loaded the dataset.
+2. Performed data preparation and preprocessing.
+3. Defined the machine learning model.
+4. Created hyperparameter search spaces.
+5. Applied GridSearchCV.
+6. Applied RandomizedSearchCV.
+7. Retrieved the best hyperparameters.
+8. Evaluated the tuned model.
+
+## Tools and Technologies
+- Python
+- Jupyter Notebook
+- Pandas
+- NumPy
+- Scikit-learn
+- Matplotlib (if used)
+
+## Learning Outcomes
+Through this project, I gained practical experience with two important hyperparameter optimization techniques. I developed an understanding of exhaustive and randomized parameter searches, cross-validation, and the role of hyperparameter selection in improving machine learning models.
+
+## Project Structure
+```text
+Hyperparameter-Tuning-GridSearchCV/
+│
+├── grid_search_cv.ipynb
+└── README.md
+```
+
+## Project Status
+Completed as part of my Machine Learning learning and practice journey.
